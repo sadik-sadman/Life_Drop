@@ -1,0 +1,23 @@
+:root {
+    --primary-color: #e63946;
+    --secondary-color: #f1faee;
+    --text-dark: #1d3557;
+    --text-light: #457b9d;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+}
+
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+img { max-width: 100%; display: block; }

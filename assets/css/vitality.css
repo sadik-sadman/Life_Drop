@@ -1,0 +1,125 @@
+/* Vitality Theme */
+:root {
+    --vt-red: #D90429;
+    --vt-dark-red: #8D0801;
+    --vt-white: #EDF2F4;
+    --vt-dark: #2B2D42;
+}
+
+body.vitality-body {
+    background-color: var(--vt-white);
+    color: var(--vt-dark);
+    font-family: 'Poppins', sans-serif;
+}
+
+.vt-btn {
+    background-color: var(--vt-red);
+    color: white;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 5px 15px rgba(217, 4, 41, 0.4);
+    animation: pulse-red 2s infinite;
+}
+
+.vt-btn:hover {
+    background-color: var(--vt-dark-red);
+    transform: scale(1.05);
+}
+
+@keyframes pulse-red {
+    0% {
+        box-shadow: 0 0 0 0 rgba(217, 4, 41, 0.7);
+    }
+
+    70% {
+        box-shadow: 0 0 0 15px rgba(217, 4, 41, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(217, 4, 41, 0);
+    }
+}
+
+.vt-hero {
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: url('../images/hero-bg-dots.svg') center/cover;
+    /* Fallback or generated pattern */
+    padding: 20px;
+}
+
+.vt-hero h1 {
+    font-size: 4rem;
+    font-weight: 900;
+    color: var(--vt-dark);
+    margin-bottom: 20px;
+    line-height: 1.1;
+}
+
+.vt-hero h1 span {
+    color: var(--vt-red);
+}
+
+.vt-heart-icon {
+    width: 60px;
+    height: 60px;
+    background: var(--vt-red);
+    mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z'></path></svg>") no-repeat center;
+    mask-size: contain;
+    -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='black' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z'></path></svg>") no-repeat center;
+    -webkit-mask-size: contain;
+    animation: heartbeat 1.5s ease-in-out infinite;
+    margin-bottom: 20px;
+}
+
+@keyframes heartbeat {
+    0% {
+        transform: scale(1);
+    }
+
+    14% {
+        transform: scale(1.3);
+    }
+
+    28% {
+        transform: scale(1);
+    }
+
+    42% {
+        transform: scale(1.3);
+    }
+
+    70% {
+        transform: scale(1);
+    }
+}
+
+.vt-stats {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 60px;
+}
+
+.vt-stat-item h3 {
+    font-size: 2.5rem;
+    color: var(--vt-red);
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.vt-stat-item p {
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #666;
+}

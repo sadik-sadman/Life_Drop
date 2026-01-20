@@ -1,0 +1,11 @@
+# Editor / IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment & config
+.env
+.env.*
+config/db.php
+config/database.php
